@@ -1,0 +1,2 @@
+# Use Java 8 for this project (Processing 3 + macOS compatibility)
+java=8.0.482-zulu

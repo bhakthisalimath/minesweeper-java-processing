@@ -1,0 +1,12 @@
+# Gradle
+.gradle/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+
+# Optional
+bin/
